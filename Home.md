@@ -17,3 +17,5 @@ PAK files in this bundle (as of now):
 * **3 - Fighter Base Attribute**: Contains a change to the Base HP value (500 HP --> 600 HP)
 * **4 - Fighter Growth Rate**: Contains changes to HP and Defense grow rates (1 --> 1.2)
 * **5 - Fighter Stat Adjustment**: Contains a change to the stat adjustment value for HP (150 --> 200)
+
+</spoiler>
