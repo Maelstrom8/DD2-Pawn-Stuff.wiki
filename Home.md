@@ -11,10 +11,10 @@ This is a bundle of modifications, specific modifications that can affect a pawn
 <Details>
 <summary>PAK files in this bundle (as of now)</summary>
 
-* **1 - Fighter Skills**: Contains changes to two fighter skills. Tusk Toss' charge time (set to 0.5 seconds), and Steeled Foundation damage reduction (set to 0.5)
-* **2 - Fighter Augments**: Contains a change to the Mettle Augment (I increased the percentage from 30% to 40%)
-* **3 - Fighter Base Attribute**: Contains a change to the Base HP value (500 HP --> 600 HP)
-* **4 - Fighter Growth Rate**: Contains changes to HP and Defense grow rates (1 --> 1.2)
-* **5 - Fighter Stat Adjustment**: Contains a change to the stat adjustment value for HP (150 --> 200)
+1 - Fighter Skills: Contains changes to two fighter skills. Tusk Toss' charge time (set to 0.5 seconds), and Steeled Foundation damage reduction (set to 0.5)
+2 - Fighter Augments: Contains a change to the Mettle Augment (I increased the percentage from 30% to 40%)
+3 - Fighter Base Attribute: Contains a change to the Base HP value (500 HP --> 600 HP)
+4 - Fighter Growth Rate: Contains changes to HP and Defense grow rates (1 --> 1.2)
+5 - Fighter Stat Adjustment: Contains a change to the stat adjustment value for HP (150 --> 200)
 
 </Details>
